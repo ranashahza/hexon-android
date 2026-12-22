@@ -1,3 +1,3 @@
-3
-https://raw.githubusercontent.com/ranashahza/hexon-android/main/HEXON_Android_v1.2.apk
-4afe577237ffc80752e3e9087776d158
+4
+https://raw.githubusercontent.com/ranashahza/hexon-android/main/HEXON_Android_v1.3.apk
+63ebbf93dc162f62c4324cdaa11b3107
